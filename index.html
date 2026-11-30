@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>福岡のフットサルチーム Tio Fresco ❘ 練習試合募集</title>
+    <meta name="description" content="福岡（金の隈・宇美・糸島など）で活動する40代メインの社会人フットサルチーム「Tio Fresco（ティオフレスコ）」公式サイト。第2・第4土曜の夜に活動中。未経験・経験者問わずメンバー&練習試合相手を募集中!">
+
+    <!-- X（Twitter）およびLINE大型プレビュー用 -->
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- LINE・SNSシェア（OGP）設定 -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tio-fresco.netlify.app">
+    <meta property="og:title" content="Tio Fresco | 福岡の社会人フットサルチーム">
+    <meta property="og:description" content="福岡で活動する社会人フットサルチーム「ティオフレスコ」の公式サイトです。練習試合相手・参加希望者を受付中！">
+    <meta property="og:image" content="https://tio-fresco.netlify.app/ogp.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Tio Fresco</h1>
+
+    <p class="ruby-text">ティオ フレスコ</p>
+    <p>福岡近辺でフットサルをやってる40代メインの社会人チームです</p>
+    <p>一緒に楽しくプレーできる練習試合チームの参加を募集しています！</p>
+  </header>
+  <section>
+    <h2>チーム概要</h2>
+    <p>未経験者から経験者まで楽しくプレーしています</p>
+    <p>在籍メンバー 10人</p>
+  </section>
+
+  <section>
+
+    <h2>活動内容</h2>
+    <p><strong>【場所】</strong><br>主に 金の隈, 宇美 , 糸島などフットサルコートで活動中</p>
+    <p><strong>【日時】</strong><br>第2•第4 土曜日 (19:00～21:00メイン)</p>
+
+  </section>
+  <section>
+    <h2>練習試合•参加希望</h2>
+    <form id="contact-form" action="https://formspree.io/f/mbgoeqbo" method="POST">
+      <div class="form-group">
+        <label for="name">お名前</label>
+        <input type="text" id="name" name="お名前" placeholder="例：山田 太郎" required>
+      </div>
+
+      <div class="form-group">
+        <label for="contact">ご連絡先(メール or LINEなど)</label>
+        <input type="text" id="contact" name="ご連絡先" placeholder="例:example@mail.com"required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">ご質問</label>
+        <textarea id="message" name="ご質問" rows="4" placeholder="練習試合、参加希望などお気軽にどうぞ！"></textarea>
+      </div>
+
+      <button type="submit" id="submit-btn">送信する</button>
+    </form>
+  </section>
+  <footer>
+    <p>&copy; 2026 Tio Fresco. all rights reserved.</p>
+  </footer>
+  <script src="script.js" ></script> 
+</body>
+</html>

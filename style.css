@@ -1,0 +1,163 @@
+body{
+    font-family: sans-serif;
+    background-color: #f4f6f8;
+    font-size: 20px;
+    margin: 0;
+    padding: 20px;
+    color: #333333;
+}
+header{
+    text-align: center;
+    color: #ffffff;
+    padding: 50px 20px;
+    border-radius: 8px;
+    border-bottom: 4px solid #32cd32;
+
+    background-image: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), url("hero.jpg");
+    background-size: cover;
+    background-position: center 60%;
+    background-repeat: no-repeat;
+}
+
+header h1{
+  color: #ffffff;
+  font-size: 35px;
+  margin: 0;
+}
+
+header .ruby-text{
+  color: #d4af37;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-top: 4px;
+  margin-bottom: 12px;
+}
+
+header p{
+    color: #ffffff;
+    font-size: 18px;
+    margin-top: 8px;
+}
+
+section{
+    background-color: #ffffff;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+h2{
+    margin-top: 0;
+    border-left: 5px solid #32cd32; 
+    padding-left: 12px;
+}
+footer{
+    text-align: center;
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+}
+
+/* フォーム全体の整列 */
+.form-group {
+  margin-bottom: 15px;
+}
+
+/* ラベル文字 */
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+/* 入力ボックス（文字入力・テキストエリア） */
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  box-sizing: border-box; /* 枠線を含めて幅100%に収める */
+  font-family: inherit;
+  font-size: 14px;
+}
+
+/* 入力欄をクリックしたとき（ライムグリーンの光で強調） */
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #32cd32;
+  box-shadow: 0 0 5px rgba(50, 205, 50, 0.4);
+}
+
+/* 送信ボタン */
+#submit-btn {
+  background-color: #222222;
+  color: #ffffff;
+  border: 1px solid #32cd32;
+  padding: 12px 30px;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: 100%; /* スマホでも押しやすい幅広 */
+}
+
+#submit-btn:hover {
+  background-color: #d4af37;
+  color: #222222;
+  border-color: #d4af37;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  body{
+    padding: 10px;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  header{
+    padding: 30px 15px;
+    background-position: center 65%;
+  }
+
+  header h1{
+    font-size: 28px;
+    margin: 0;
+  }
+
+  header .ruby-text{
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+
+  header p{
+    font-size: 13px;
+    margin-top: 6px;
+  }
+
+  section{
+    padding: 18px 16px;
+    margin-top: 12px;
+  }
+  h2{
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+
+  .form-group input,
+  .form-group textarea{
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  #submit-btn{
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+  }
+
+}
