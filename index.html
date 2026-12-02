@@ -34,14 +34,26 @@
     <p>未経験者から経験者まで楽しくプレーしています</p>
     <p>在籍メンバー 10人</p>
   </section>
-
   <section>
-
     <h2>活動内容</h2>
-    <p><strong>【場所】</strong><br>主に 金の隈, 宇美 , 糸島などフットサルコートで活動中</p>
-    <p><strong>【日時】</strong><br>第2•第4 土曜日 (19:00～21:00メイン)</p>
+    <p>
+      <strong>【場所】</strong><br>
+      主に 
+      <button type="button" class="venue-btn" data-place="スプラージ金隈">金の隈</button>、
+      <button type="button" class="venue-btn" data-place="The Foot 宇美">宇美</button>、
+      <button type="button" class="venue-btn" data-place="糸島運動公園">糸島</button>
+      などのコートで活動中
+    </p>
 
+    <!-- ここを追加：ふわっと現れる地図案内枠 -->
+    <div id="map-info" class="map-info hidden">
+      <p id="map-place-name">金の隈コート</p>
+      <a id="map-link" href="#" target="_blank" rel="noopener noreferrer">Googleマップで場所を見る ↗</a>
+    </div>
+
+    <p><strong>【日時】</strong><br>第2•第4 土曜日 (19:00～21:00メイン)</p>
   </section>
+  
   <section>
     <h2>練習試合•参加希望</h2>
     <form id="contact-form" action="https://formspree.io/f/mbgoeqbo" method="POST">

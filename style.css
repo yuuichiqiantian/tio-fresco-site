@@ -161,3 +161,54 @@ footer{
   }
 
 }
+/* 場所名のボタン風デザイン */
+.venue-btn {
+  background: none;
+  border: none;
+  color: #2e7d32;
+  font-weight: bold;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 2px 4px;
+  font-size: 1rem;
+}
+
+.venue-btn:hover {
+  background-color: #e8f5e9;
+  border-radius: 4px;
+}
+
+/* ふわっと現れる地図の案内枠 */
+.map-info {
+  margin: 12px 0;
+  padding: 12px 16px;
+  background-color: #f1f8e9;
+  border-left: 4px solid #4caf50;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.map-info.hidden {
+  display: none;
+  opacity: 0;
+  transform: translateY(-8px);
+}
+
+.map-info p {
+  margin: 0 0 6px 0;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.map-info a {
+  display: inline-block;
+  color: #1976d2;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.map-info a:hover {
+  text-decoration: underline;
+}
