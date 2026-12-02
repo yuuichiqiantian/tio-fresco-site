@@ -161,7 +161,7 @@ footer{
   }
 
 }
-/* 場所名のボタン風デザイン */
+/* 場所名のボタン風デザイン（スマホ対応版） */
 .venue-btn {
   background: none;
   border: none;
@@ -169,8 +169,10 @@ footer{
   font-weight: bold;
   text-decoration: underline;
   cursor: pointer;
-  padding: 2px 4px;
+  padding: 4px 6px;       /* 指で押しやすいように少し広げる */
   font-size: 1rem;
+  touch-action: manipulation; /* スマホのタップ遅延・ダブルタップ拡大を防止 */
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0.1); /* タップした瞬間に薄く色をつける */
 }
 
 .venue-btn:hover {
