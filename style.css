@@ -214,3 +214,9 @@ footer{
 .map-info a:hover {
   text-decoration: underline;
 }
+/* Netlifyバッジの非表示 */
+[data-netlify-identity-menu],
+.netlify-badge,
+iframe[src*="netlify"] {
+  display: none !important;
+}
